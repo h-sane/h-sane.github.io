@@ -1,0 +1,6 @@
+# Private job-search material — never publish (root folder only, not assets/resume)
+/Resume/
+.claude/
+scratchpad/
+*.log
+.DS_Store
