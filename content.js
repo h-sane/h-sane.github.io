@@ -31,7 +31,7 @@ const PROFILE = {
 const HELLO_SAHAY = { name:"hello-sahay", url:"https://github.com/h-sane/hello-sahay", lang:"TypeScript",
   desc:"Voice-AI helpline for rural patients in Tamil, Hindi and English: finds hospitals, books appointments and cites its answers. Team prototype for Dexathon 2026; I wrote most of the commits." };
 const MEDIAMIND = { name:"MediaMind", url:"https://github.com/h-sane/MediaMind", lang:"C#",
-  desc:"Local-first Windows media manager built on a fork of the Files app (WinUI 3, C#) with a Python engine: duplicate detection and face clustering, with review and undo before files change." };
+  desc:"Solo-built, local-first Windows media manager on a fork of the Files app (WinUI 3, C#) with a Python engine: duplicate detection and face clustering, with review and undo before files change." };
 const SARA = { name:"SARA-Hybrid-Assistant", url:"https://github.com/h-sane/SARA-Hybrid-Assistant", lang:"Python",
   desc:"Desktop copilot that routes tasks between cloud (Gemini) and local (Ollama) models, with ChromaDB retrieval and the Automation Tree GUI-automation engine." };
 const COACH = { name:"communication-coach", url:"https://github.com/h-sane/communication-coach", lang:"Python",
@@ -41,11 +41,11 @@ const STROKE = { name:"Brain_Stroke_Detection", url:"https://github.com/h-sane/B
 const ISL = { name:"ISL_Translator", url:"https://github.com/h-sane/ISL_Translator", lang:"Python",
   desc:"Translates Indian Sign Language into natural sentences." };
 
-const PINNED = [HELLO_SAHAY, MEDIAMIND, SARA, COACH, STROKE, ISL];
+const PINNED = [MEDIAMIND, HELLO_SAHAY, SARA, COACH, STROKE, ISL];
 
 const REPOS = [
-  { ...HELLO_SAHAY, topics:["voice-ai","tool-calling","pgvector","fastapi"] },
   { ...MEDIAMIND, topics:["winui","csharp","fastapi","onnx","computer-vision"] },
+  { ...HELLO_SAHAY, topics:["voice-ai","tool-calling","pgvector","fastapi"] },
   { ...SARA, topics:["langchain","gemini","ollama","rag","automation"] },
   { name:"aurum-v1", desc:"Gold price forecasting dashboard.", lang:"Python", topics:["forecasting","python"], url:"https://github.com/h-sane/aurum-v1" },
   { name:"kaleidoscope", desc:"Proactive retrieval-augmented generation experiment.", lang:"Python", topics:["rag","llm","retrieval"], url:"https://github.com/h-sane/kaleidoscope" },
@@ -58,14 +58,15 @@ const REPOS = [
 
 const EXPERIENCE = [
   { role:"AI Innovation Intern", org:"Nirmaan Learning LLP", date:"Jan 2026 – Present", loc:"Remote", points:[
-    "Top contributor by commit volume (950+ commits on the main development branch) on a 6-engineer team building an AI-powered learning platform for K-12 schools (FastAPI, PostgreSQL, React, React Native, AWS).",
-    "Designed and built Simulation Lab, a roughly 5,000-line Python engine that simulates tutoring sessions across AWS Bedrock models, scores them with an LLM judge, runs A/B sweeps and releases versioned prompts after human approval.",
-    "Bootstrapped the FastAPI service and became its top backend committer: REST APIs, PostgreSQL models, Alembic migrations, and JWT/OTP sign-in delivered over WhatsApp.",
-    "Built features in the React Native student app for Android, iOS and iPad, including Apple In-App Purchase with server-side verification and Razorpay checkout on Android.",
-    "Shipped the Curriculum and Boards module alone in a 2-day sprint: 8 endpoints, 2 tables, content for 4 education boards and 23 tests.",
-    "Built a CrewAI pipeline that turns lesson PDFs into assessments, and added Whisper voice input.",
+    "Top contributor by commit volume (950+ commits on the main development branch) on a 6-engineer team building an AI learning platform for K-12 schools: backend, student and teacher apps, and admin web portals.",
+    "Bootstrapped the FastAPI backend and became its top committer: REST APIs, PostgreSQL models, Alembic migrations, and JWT/OTP sign-in delivered over WhatsApp.",
+    "Built the React Native student app for Android, iOS and iPad with the team, including Apple In-App Purchase with server-side verification and Razorpay checkout; also worked on the teacher app.",
+    "Built class chat over WebSockets, announcements, claim-code enrollment, attendance, timetables and calendar.",
+    "Extended the AI tutor: live whiteboard visuals, post-session insight and drift-detection agents, Gemini grading, Whisper voice input and a CrewAI assessment pipeline.",
+    "Designed and built Simulation Lab, a roughly 5,000-line Python engine for LLM evaluation and prompt optimization.",
+    "Shipped the Curriculum and Boards module alone in a 2-day sprint: 8 endpoints, 2 tables and 23 tests.",
   ]},
-  { role:"Co-Founder and Lead Computer Vision Engineer", org:"Verde Solutions", date:"Oct 2025 – Present", loc:"Chennai · Newgen IEDC funded startup", points:[
+  { role:"Co-Founder and Lead Computer Vision Engineer", org:"Verde Solutions", date:"Oct 2024 – Oct 2025", loc:"Chennai · Newgen IEDC funded startup", points:[
     "Architected the visual navigation stack for an autonomous drone charging station, securing government funding from Newgen IEDC.",
     "Engineered a precision landing system (OpenCV, ArUco markers) with sub-10 cm accuracy, integrated with Pixhawk 4 flight controllers.",
   ]},
@@ -96,7 +97,7 @@ const MILESTONES = [
   { date:"2026", title:"Finished B.Tech in Computer Science", body:"Dr. MGR Educational and Research Institute, Chennai." },
   { date:"March 2026", title:"Submitted a paper to CIIR 2026", body:"Automation Tree: A Persistent Hierarchical UI Execution Framework. Under review." },
   { date:"January 2026", title:"Joined Nirmaan Learning as AI Innovation Intern", body:"Working across the backend, the AI layer and the mobile app." },
-  { date:"October 2025", title:"Co-founded Verde Solutions", body:"Government funding from Newgen IEDC for an autonomous drone charging station." },
+  { date:"October 2024", title:"Co-founded Verde Solutions", body:"Government funding from Newgen IEDC for an autonomous drone charging station." },
 ];
 
 // Hackathons, workshops, symposiums, community
