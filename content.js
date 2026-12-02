@@ -25,7 +25,7 @@ const PROFILE = {
   followers: 1,
   following: 4,
   resume: "assets/resume/Hussain_S_CV_2026-12.pdf",
-  achievements: ["Top committer at Nirmaan", "Startup co-founder", "Paper under review", "AWS certified"],
+  achievements: ["Top committer at Nirmaan", "Startup co-founder", "Paper under review", "AWS data science course"],
 };
 
 const HELLO_SAHAY = { name:"hello-sahay", url:"https://github.com/h-sane/hello-sahay", lang:"TypeScript",
@@ -85,7 +85,7 @@ const SKILLS = [
 const EDU = [
   { name:"Dr. MGR Educational and Research Institute", desc:"B.Tech in Computer Science and Engineering, 2022 – 2026, CGPA 8.0/10" },
   { name:"CSI Bishop Corrie AIHSS", desc:"Higher Secondary Certificate, 2022, 76/100" },
-  { name:"AWS Certified: Data Science", desc:"Certification" },
+  { name:"AWS Data Science, 60-hour course", desc:"Certificate of completion, Nov 2024" },
   { name:"NPTEL: Cloud Computing", desc:"Certification" },
   { name:"freeCodeCamp: Machine Learning with Python", desc:"Certification" },
 ];
